@@ -130,3 +130,7 @@ Os jogares controlam seus personagens e uma parte da [[Fúria do Horizonte]] e s
 # Resolução 
 Sua recompensa depende das cenas que conseguiram resolver com sucesso.
 Quanto mais cenas resolverem, mas forte será a **[[Cabeça Revivida de Baragran]]**.
+Ela revela e fala com eles sobre seus poderes e seus pertences.
+Mais tarde tem um sonho em que os detalhes da sua busca são revelados para eles:
+> Seu destino é o observatório ao norte. Decifrem os mapas.
+> 4 luas, 4 ventos, 4 estações, 4 elementos, 4 chaves e 4 fechaduras. Encontrem todas e descubram a cidade que foi coberta.

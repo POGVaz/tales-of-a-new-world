@@ -8,54 +8,26 @@
         "type": "tabs",
         "children": [
           {
-            "id": "27a9a86dc725a94e",
+            "id": "2a79bd4d3ab39a21",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Pessoas/Alambrushatri.md",
+                "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Diário/2026-11-19.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Alambrushatri"
+              "title": "2026-11-19"
             }
           },
           {
-            "id": "bbf7b50a48ea59bb",
+            "id": "ddba5440f4347220",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Itens/Baragran/Cabeça Revivida de Baragran.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cabeça Revivida de Baragran"
-            }
-          },
-          {
-            "id": "f8c3392ded39afe3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Pessoas/Baragran Barba-de-Tempestade.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Baragran Barba-de-Tempestade"
-            }
-          },
-          {
-            "id": "ea7824b67ecbe3ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-10-18.md",
+                "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Diário/2026-10-18.md",
                 "mode": "source",
                 "source": false
               },
@@ -64,7 +36,7 @@
             }
           },
           {
-            "id": "2a79bd4d3ab39a21",
+            "id": "c23636fa8f182586",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -77,8 +49,7 @@
               "title": "Sonhos de um Pirata Morto"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -192,7 +163,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Mangue de Achahuitl/Sonhos de um Pirata Morto.md",
+            "file": "Campanhas/A Fortuna do Mar-Estilhaçado/Diário/2026-11-19.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -243,6 +214,9 @@
   },
   "active": "2a79bd4d3ab39a21",
   "lastOpenFiles": [
+    "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Mangue de Achahuitl/Sonhos de um Pirata Morto.md",
+    "Campanhas/A Fortuna do Mar-Estilhaçado/Diário/2026-11-19.md",
+    "Campanhas/A Fortuna do Mar-Estilhaçado/Diário/2026-10-18.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Lugares/O Mar-Estilhaçado.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Itens/Baragran/Cabeça Revivida de Baragran.md",
     "Cosmologia/Planos de Existência/Limbo.md",
@@ -251,7 +225,6 @@
     "Campanhas/A Fortuna do Mar-Estilhaçado/Pessoas/Prahasta Agni.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Pessoas/Baragran Barba-de-Tempestade.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Mangue de Achahuitl/O cerco ao Castelo Afundado.md",
-    "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Mangue de Achahuitl/Sonhos de um Pirata Morto.md",
     "2026-10-18.md",
     "Personagens/Taranis Lauricom.md",
     "Personagens/Gurum Escamarela.md",
@@ -268,8 +241,6 @@
     "Discussões/Cosmologia.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Grupos/Tripulação de Baragran.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Segredos Submersos/Segredos Submersos.md",
-    "Campanhas/A Fortuna do Mar-Estilhaçado/Histórias/Segredos Submersos/Korrum Casco-Lascado.md",
-    "Personagens/Sabbar Khelvok.md",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Itens/Documentos",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Calabouços/O Castelo Afundado de Tletozuma",
     "Campanhas/A Fortuna do Mar-Estilhaçado/Calabouços/A Gruta de Serena",
